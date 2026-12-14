@@ -1,7 +1,7 @@
 ## pt-BR
 
 **POLÍTICA DE PRIVACIDADE — Parking Training**
-Última atualização: 11 de dezembro de 2026
+Última atualização: 14 de dezembro de 2026
 Desenvolvedor: VandreApps
 
 ### 1. Resumo
@@ -18,6 +18,7 @@ Não há anúncios nem compras dentro do jogo. Você pode recusar os dois e joga
 
 - Progresso (fases concluídas, tempos, recordes)
 - Preferências (idioma, volume, opções de tela, respostas aos pedidos de permissão)
+- Um resumo de como as últimas fases jogadas foram montadas, para carregá-las mais rápido ao repetir
 
 Esses dados não são enviados a ninguém. Apagar o jogo ou usar "apagar progresso" em Opções os remove.
 
@@ -76,7 +77,7 @@ Dúvidas e pedidos sobre esta política: vandreapps@gmail.com
 ## en-US
 
 **PRIVACY POLICY — Parking Training**
-Last updated: December 11, 2026
+Last updated: December 14, 2026
 Developer: VandreApps
 
 ### 1. Summary
@@ -93,6 +94,7 @@ There are no ads and no in-app purchases. You can decline both and play normally
 
 - Progress (completed levels, times, records)
 - Preferences (language, volume, display options, your answers to the permission requests)
+- A summary of how the last levels you played were built, so they load faster when replayed
 
 This data is not sent to anyone. Uninstalling the game or using "erase progress" in Options removes it.
 
