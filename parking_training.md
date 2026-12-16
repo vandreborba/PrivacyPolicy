@@ -1,7 +1,7 @@
 ## pt-BR
 
 **POLÍTICA DE PRIVACIDADE — Parking Training**
-Última atualização: 14 de dezembro de 2026
+Última atualização: 16 de dezembro de 2026
 Desenvolvedor: VandreApps
 
 ### 1. Resumo
@@ -12,13 +12,17 @@ na primeira abertura do jogo ou depois em Opções, e cada item é escolhido sep
 - **Ranking online:** envia seu apelido e seus melhores tempos.
 - **Estatísticas anônimas:** envia dados anônimos de uso para o desenvolvedor melhorar o jogo.
 
-Não há anúncios nem compras dentro do jogo. Você pode recusar os dois e jogar normalmente, inclusive sem internet.
+Você pode recusar os dois e jogar normalmente, inclusive sem internet.
+
+Na **versão Android (Google Play)** o jogo é gratuito e mostra **anúncios** (Google AdMob), e há uma **compra única dentro do app para remover os
+anúncios**. As versões do itch.io e do navegador não têm anúncios nem compras.
 
 ### 2. Dados guardados no aparelho
 
 - Progresso (fases concluídas, tempos, recordes)
 - Preferências (idioma, volume, opções de tela, respostas aos pedidos de permissão)
 - Um resumo de como as últimas fases jogadas foram montadas, para carregá-las mais rápido ao repetir
+- Na versão Android, o tempo de jogo acumulado (para saber quando mostrar um anúncio) e se a compra de remover anúncios está ativa
 
 Esses dados não são enviados a ninguém. Apagar o jogo ou usar "apagar progresso" em Opções os remove.
 
@@ -40,6 +44,24 @@ Esses eventos não têm nome, e-mail nem qualquer dado de contato. A Unity pode 
 modelo do aparelho, sistema operacional, idioma e país aproximado, e um identificador anônimo de instalação. O desenvolvedor usa esses dados só para
 ver onde o jogo trava e melhorar as fases.
 
+### 4-A. Anúncios (somente na versão Android)
+
+Os anúncios são fornecidos pelo **Google AdMob**. Aparecem em intervalos longos (cerca de um a cada 10 minutos de jogo), em uma tela de carregamento
+de fase, nunca durante a direção. Para mostrar e medir anúncios, o Google pode coletar e usar o **ID de publicidade** do seu aparelho, o endereço IP
+(do qual deduz uma localização aproximada), dados do aparelho (modelo, sistema, idioma) e como você interage com os anúncios. O desenvolvedor não
+recebe esses dados individuais.
+
+- Nas regiões em que a lei exige (como Espaço Econômico Europeu e Reino Unido), o jogo pede o seu **consentimento** antes de mostrar anúncios
+  personalizados.
+- Você pode **redefinir o ID de publicidade ou desativar a personalização** nas configurações do Android (Google > Anúncios).
+- Quem compra a opção de remover anúncios deixa de receber anúncios.
+
+### 4-B. Compra para remover anúncios (somente na versão Android)
+
+A compra é feita e cobrada pela **Google Play**; o desenvolvedor não vê nem guarda dados de pagamento. Para reconhecer a compra (inclusive depois de
+reinstalar o jogo ou trocar de aparelho), o jogo usa o serviço **RevenueCat**, que recebe um identificador anônimo de usuário, o registro da compra e
+dados técnicos do aparelho. Não pedimos nome, e-mail nem telefone.
+
 ### 5. Seus controles e seus direitos
 
 - **Mudar de ideia a qualquer momento:** Opções > dados. Desligar as estatísticas pede à Unity que apague o que já foi enviado deste aparelho e
@@ -53,7 +75,9 @@ ver onde o jogo trava e melhorar as fases.
 ### 6. Terceiros
 
 O ranking e as estatísticas usam o **Unity Gaming Services** (Authentication, Leaderboards, Cloud Code e Analytics). A Unity trata os dados conforme a
-política dela: https://unity.com/legal/privacy-policy. A distribuição pela Google Play ou pelo itch.io segue as políticas dessas lojas.
+política dela: https://unity.com/legal/privacy-policy. Na versão Android, os anúncios usam o **Google AdMob** (https://policies.google.com/privacy e
+https://policies.google.com/technologies/ads) e a compra usa a **Google Play** e o **RevenueCat** (https://www.revenuecat.com/privacy). A distribuição
+pela Google Play ou pelo itch.io segue as políticas dessas lojas.
 
 ### 7. Crianças
 
@@ -77,7 +101,7 @@ Dúvidas e pedidos sobre esta política: vandreapps@gmail.com
 ## en-US
 
 **PRIVACY POLICY — Parking Training**
-Last updated: December 14, 2026
+Last updated: December 16, 2026
 Developer: VandreApps
 
 ### 1. Summary
@@ -88,13 +112,17 @@ first launch or later in Options, and each item is chosen separately:
 - **Online ranking:** sends your nickname and your best times.
 - **Anonymous statistics:** sends anonymous usage data so the developer can improve the game.
 
-There are no ads and no in-app purchases. You can decline both and play normally, even offline.
+You can decline both and play normally, even offline.
+
+On the **Android version (Google Play)** the game is free and shows **ads** (Google AdMob), and there is a **one-time in-app purchase to remove the
+ads**. The itch.io and browser versions have no ads and no purchases.
 
 ### 2. Data stored on your device
 
 - Progress (completed levels, times, records)
 - Preferences (language, volume, display options, your answers to the permission requests)
 - A summary of how the last levels you played were built, so they load faster when replayed
+- On Android, your accumulated play time (to know when to show an ad) and whether the remove-ads purchase is active
 
 This data is not sent to anyone. Uninstalling the game or using "erase progress" in Options removes it.
 
@@ -116,6 +144,23 @@ completions. These events contain no name, email or contact details. Unity may r
 device model, operating system, language, approximate country, and an anonymous installation identifier. The developer uses this data only to see where
 the game gets stuck and to improve the levels.
 
+### 4-A. Ads (Android version only)
+
+Ads are provided by **Google AdMob**. They appear at long intervals (about one every 10 minutes of play), on a level loading screen, never while you
+drive. To show and measure ads, Google may collect and use your device's **advertising ID**, your IP address (from which it infers an approximate
+location), device data (model, system, language) and how you interact with ads. The developer does not receive this individual data.
+
+- Where the law requires it (such as the European Economic Area and the United Kingdom), the game asks for your **consent** before showing
+  personalized ads.
+- You can **reset your advertising ID or turn off personalization** in Android settings (Google > Ads).
+- Anyone who buys the remove-ads option stops receiving ads.
+
+### 4-B. Remove-ads purchase (Android version only)
+
+The purchase is made and charged by **Google Play**; the developer does not see or store payment details. To recognize the purchase (including after
+reinstalling the game or changing device), the game uses **RevenueCat**, which receives an anonymous user identifier, the purchase record and
+technical device data. We do not ask for a name, email or phone number.
+
 ### 5. Your controls and rights
 
 - **Change your mind at any time:** Options > data. Turning statistics off asks Unity to delete what was already sent from this device and stops
@@ -129,7 +174,9 @@ the game gets stuck and to improve the levels.
 ### 6. Third parties
 
 The ranking and statistics use **Unity Gaming Services** (Authentication, Leaderboards, Cloud Code and Analytics). Unity handles the data under its own
-policy: https://unity.com/legal/privacy-policy. Distribution through Google Play or itch.io follows those stores' policies.
+policy: https://unity.com/legal/privacy-policy. On the Android version, ads use **Google AdMob** (https://policies.google.com/privacy and
+https://policies.google.com/technologies/ads) and the purchase uses **Google Play** and **RevenueCat** (https://www.revenuecat.com/privacy).
+Distribution through Google Play or itch.io follows those stores' policies.
 
 ### 7. Children
 
