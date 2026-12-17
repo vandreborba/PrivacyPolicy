@@ -46,8 +46,8 @@ ver onde o jogo trava e melhorar as fases.
 
 ### 4-A. Anúncios (somente na versão Android)
 
-Os anúncios são fornecidos pelo **Google AdMob**. Aparecem em intervalos longos (cerca de um a cada 10 minutos de jogo), em uma tela de carregamento
-de fase, nunca durante a direção. Para mostrar e medir anúncios, o Google pode coletar e usar o **ID de publicidade** do seu aparelho, o endereço IP
+Os anúncios são fornecidos pelo **Google AdMob**. Aparecem de vez em quando (cerca de um a cada 5 minutos de jogo), na tela de carregamento
+depois de concluir uma fase, nunca durante a direção. Para mostrar e medir anúncios, o Google pode coletar e usar o **ID de publicidade** do seu aparelho, o endereço IP
 (do qual deduz uma localização aproximada), dados do aparelho (modelo, sistema, idioma) e como você interage com os anúncios. O desenvolvedor não
 recebe esses dados individuais.
 
@@ -146,7 +146,7 @@ the game gets stuck and to improve the levels.
 
 ### 4-A. Ads (Android version only)
 
-Ads are provided by **Google AdMob**. They appear at long intervals (about one every 10 minutes of play), on a level loading screen, never while you
+Ads are provided by **Google AdMob**. They appear occasionally (about one every 5 minutes of play), on the loading screen after you finish a level, never while you
 drive. To show and measure ads, Google may collect and use your device's **advertising ID**, your IP address (from which it infers an approximate
 location), device data (model, system, language) and how you interact with ads. The developer does not receive this individual data.
 
