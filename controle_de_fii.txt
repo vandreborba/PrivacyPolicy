@@ -1,599 +1,291 @@
-Rascunho — Política de Privacidade (Controle de FII)
-
-
-
-Copiar para: https://github.com/vandreborba/PrivacyPolicy/blob/main/controle_de_fii.txt
-
-
-
 pt-BR (Português Brasileiro)
 
 POLÍTICA DE PRIVACIDADE — Controle de FII
-Última atualização: 13 de junho de 2026
+Última atualização: 30 de dezembro de 2026
 Desenvolvedor: VandreApps
-
 
 
 SOBRE O DESENVOLVEDOR
 
-VandreApps é um desenvolvedor independente, atuando como pessoa física, sem vínculo a qualquer empresa ou organização corporativa. Todo o desenvolvimento, manutenção e suporte do aplicativo Controle de FII são realizados de forma autônoma e individual.
-
+VandreApps é um desenvolvedor independente, atuando como pessoa física, sem vínculo a qualquer empresa. O desenvolvimento, a manutenção e o suporte do aplicativo Controle de FII são feitos de forma autônoma e individual.
 
 
 1. INTRODUÇÃO
 
-A presente Política de Privacidade contém informações sobre coleta, uso, armazenamento, tratamento e proteção dos dados dos usuários do aplicativo Controle de FII, desenvolvido por VandreApps, com a finalidade de demonstrar transparência e esclarecer sobre os tipos de dados tratados e os motivos do tratamento.
+Esta política explica quais dados são tratados quando você usa o aplicativo Controle de FII, para que servem, por quanto tempo são guardados e quais escolhas você tem.
 
 
+2. DADOS QUE FICAM NO SEU APARELHO
 
-2. ARMAZENAMENTO DE DADOS
+Sua carteira (operações, quantidades de cotas, preço médio, rendimentos, histórico de dividendos) e suas configurações são armazenadas no aparelho. A carteira completa não é enviada ao desenvolvedor. Os resumos e listas de siglas que podem sair do aparelho estão descritos nas seções 3 e 4.
 
-Armazenamento local:
-Todos os dados criados e gerenciados pelo usuário dentro do aplicativo — carteira de FIIs, cotas, operações, rendimentos, preço médio, histórico de dividendos e configurações personalizadas — são armazenados exclusivamente no dispositivo do usuário e não são enviados para servidores do desenvolvedor.
+Conforme as configurações do seu Android, o sistema pode incluir os dados do aplicativo no backup da sua Conta Google. Esse backup é controlado por você e pelo Google, e o desenvolvedor não tem acesso a ele. Arquivos que você exporta ou compartilha vão para onde você escolher.
 
-O desenvolvedor não tem acesso, não coleta e não armazena esses dados em nenhum servidor próprio.
 
-Analytics de uso:
-O aplicativo registra eventos de uso (telas visitadas, funcionalidades acessadas) através do Firebase Analytics, para fins de melhoria do aplicativo. Nenhum conteúdo pessoal criado pelo usuário é enviado nesse processo.
+3. BUSCA DE DADOS DE ATIVOS
 
+Quando sua carteira tem um ativo que não está na base do aplicativo, o app envia ao servidor as siglas desses ativos para obter os dados (cotação, nome, setor e dividendos). As siglas são consultadas em um provedor de dados de mercado (HG Brasil), sem informação que identifique você.
 
+Essas listas de siglas também são registradas, sem identificação do usuário, para corrigir falhas na base, e apagadas após cerca de 14 dias. Para evitar abuso, o servidor mantém um contador de consultas associado a um identificador anônimo de autenticação, apagado após cerca de 7 dias.
 
-3. ESTATÍSTICAS ANÔNIMAS (recurso opcional)
+Esse envio faz parte do funcionamento da busca e não depende da opção de estatísticas da comunidade. Siglas de fundos muito negociados podem ser guardadas em uma lista geral, sem ligação com usuários.
 
-O aplicativo pode enviar estatísticas agregadas e anônimas sobre o uso da carteira para viabilizar recursos do aplicativo (comparativos e rankings da comunidade). Essa participação é opcional: vem ativada por padrão, pode ser desativada a qualquer momento em Preferências → Estatísticas da Comunidade, e os dados brutos enviados são armazenados temporariamente — enquanto necessários para agregar estatísticas por mês civil (mês atual e os dois meses anteriores, aproximadamente 62 a 93 dias, conforme o calendário) — sendo removidos automaticamente após esse período. O relatório agregado exibido no aplicativo não identifica participantes individualmente.
 
-Quando ativa, são enviadas apenas informações resumidas — como siglas de FIIs (em quantidade limitada), quantidade de fundos na carteira, distribuição aproximada por setor e principais movimentações de compra ou venda do mês civil em curso. Para contar participantes sem identificá-los, o app usa um identificador aleatório gerado no aparelho, sem qualquer vínculo com nome, e-mail ou conta, e associa cada envio ao mês de referência correspondente (formato ano-mês).
+4. ESTATÍSTICAS DA COMUNIDADE (opcional)
 
-Não são enviados nome, e-mail, valores financeiros individuais, carteira completa nem histórico detalhado de operações.
+O aplicativo pode enviar um resumo da carteira para montar comparativos e rankings da comunidade. A participação vem ativada e pode ser desativada a qualquer momento em Preferências → Estatísticas da Comunidade.
 
-Ao desativar a participação, o aplicativo cessa imediatamente o envio de estatísticas e os recursos que dependem delas ficam indisponíveis.
+Quando ativa, são enviados:
+- siglas dos FIIs e ações (quantidade limitada);
+- quantidade de fundos na carteira;
+- distribuição percentual aproximada por setor;
+- os três maiores fundos e as principais compras e vendas recentes (apenas as siglas).
 
+Não são enviados nome, e-mail, valores em dinheiro, quantidades de cotas nem histórico detalhado de operações. Para contar participantes, o app usa um identificador aleatório criado no aparelho, sem vínculo com nome, e-mail ou conta.
 
+Os envios são guardados durante o mês atual e os dois meses anteriores (de 62 a 93 dias, conforme o calendário) e depois apagados automaticamente. Os relatórios agregados não identificam participantes. Para evitar abuso, um contador de envios associado ao identificador anônimo de autenticação é guardado por cerca de 7 dias.
 
-4. INFORMAÇÕES COLETADAS POR TERCEIROS
+Ao desativar a participação, o envio para, e os recursos que dependem dele ficam indisponíveis. Envios já feitos são apagados no prazo acima.
 
-O aplicativo utiliza serviços de terceiros que podem coletar informações automaticamente para fins de análise, publicidade e processamento de compras.
 
-4.1. Dados coletados pelos serviços de terceiros
+5. DADOS COLETADOS POR SERVIÇOS DE TERCEIROS
 
+O aplicativo usa serviços de terceiros para anúncios, análise de uso e compras. Eles coletam automaticamente:
+- identificadores do aparelho e do aplicativo, incluindo o ID de publicidade;
+- modelo do aparelho, sistema operacional e versão do aplicativo;
+- localização aproximada, estimada a partir do endereço IP (o app não pede permissão de localização e não usa GPS);
+- uso do aplicativo: telas visitadas, recursos acessados e duração das sessões;
+- dados de diagnóstico, falhas e desempenho;
+- anúncios exibidos e cliques;
+- histórico de compras e assinaturas feitas no app.
 
+As siglas, os valores, as quantidades e as operações da sua carteira não são enviados ao Firebase Analytics.
 
+Serviços utilizados:
+- Google AdMob: anúncios;
+- Firebase Analytics: análise de uso e desempenho;
+- Firebase Authentication, Cloud Functions, Firestore e Storage (Google): identificação anônima, servidor e arquivos de dados;
+- RevenueCat: assinaturas e compras;
+- Google Play: distribuição e pagamentos;
+- HG Brasil: dados de mercado (recebe apenas siglas, enviadas pelo nosso servidor).
 
 
-Identificação do dispositivo: modelo, sistema operacional, versão do aplicativo e identificadores únicos
+6. FINALIDADES
 
+- Fornecer as funções do aplicativo, incluindo busca de dados e comparativos.
+- Processar compras e assinaturas.
+- Exibir anúncios e medir seu desempenho.
+- Entender o uso e melhorar o aplicativo.
+- Corrigir problemas técnicos.
+- Proteger o serviço contra abuso e fraude.
 
 
-Informações de uso: frequência de acesso, funcionalidades utilizadas, duração de sessão
+7. BASE LEGAL (LGPD)
 
+- Execução de contrato: funcionamento do app, compras e assinaturas.
+- Legítimo interesse: melhoria do app, segurança, prevenção de abuso e estatísticas agregadas, inclusive as da comunidade, com opção de desativar.
+- Consentimento, quando a lei ou a plataforma o exigir, por exemplo para anúncios personalizados.
 
 
-Informações de anúncios: número de exibições, cliques e interações
+8. COMPARTILHAMENTO
 
+O desenvolvedor não vende nem aluga dados. Há compartilhamento com os serviços listados na seção 5, para as finalidades descritas. No caso de anúncios, identificadores, localização aproximada, uso do app e diagnósticos são compartilhados com o Google e seus parceiros de publicidade.
 
+Esses serviços podem processar dados em servidores fora do Brasil, conforme suas próprias políticas.
 
-Dados de transação: informações sobre compras dentro do aplicativo
 
+9. SEGURANÇA
 
+Os dados são transmitidos com criptografia (HTTPS/TLS). A segurança dos dados guardados no aparelho depende também dos seus cuidados com ele. Este é um projeto mantido por uma única pessoa, sem auditoria de segurança de terceiros, e não é possível garantir proteção absoluta.
 
-Eventos de navegação: telas visualizadas, recursos acessados, tempo em cada funcionalidade
 
+10. POR QUANTO TEMPO OS DADOS SÃO GUARDADOS
 
+- Carteira no aparelho: até você apagar os dados ou desinstalar o app (backups do Android seguem as regras da sua Conta Google).
+- Siglas de busca de dados: cerca de 14 dias.
+- Estatísticas da comunidade: mês atual e os dois anteriores (62 a 93 dias).
+- Contadores de envio de estatísticas e de consultas: cerca de 7 dias.
+- Identificador anônimo de autenticação (um código aleatório, sem nome nem e-mail): enquanto o serviço existir, ou até você usar "Excluir meus dados".
+- Dados de terceiros: conforme a política de cada serviço.
 
-Importante: O conteúdo inserido pelo usuário (siglas de FIIs, valores, quantidades, operações, rendimentos) NÃO é enviado ao Firebase Analytics. Apenas métricas de uso e navegação são coletadas.
 
-4.2. Serviços terceiros utilizados
+11. SEUS DIREITOS
 
+Você pode:
+- desativar as estatísticas da comunidade em Preferências;
+- exportar sua carteira em CSV ou XLSX pelo próprio app;
+- apagar os dados do aparelho limpando os dados do app ou desinstalando-o;
+- apagar do servidor os envios de estatísticas e o identificador anônimo em Preferências → Excluir meus dados (versões recentes do app para Android). O histórico de análise e de compras não é apagado por esse botão;
+- pedir acesso, correção ou eliminação de dados, pelo contato indicado na página do app na Google Play.
 
+Os registros do servidor não têm nome nem e-mail, e a maior parte expira sozinha nos prazos da seção 10. Por isso, pode não ser possível localizar os registros de uma pessoa específica.
 
 
+12. ANÚNCIOS PERSONALIZADOS
 
-Google AdMob: exibição de anúncios
+Você pode redefinir ou apagar o ID de publicidade e limitar anúncios personalizados nas configurações do Android, ou em https://adssettings.google.com/. Os anúncios continuam aparecendo, apenas menos relevantes.
 
 
+13. CRIANÇAS
 
-Firebase Analytics: análise de uso e desempenho do aplicativo
+O aplicativo é voltado a investidores e não se destina a crianças.
 
 
+14. MUDANÇAS NESTA POLÍTICA
 
-Firebase Firestore: armazenamento das estatísticas anônimas da comunidade (somente se a participação estiver ativa)
+Esta política pode ser atualizada. A data no início indica a versão em vigor.
 
 
+15. POLÍTICAS DOS SERVIÇOS DE TERCEIROS
 
-RevenueCat: gerenciamento de assinaturas e compras in-app (apoiador)
-
-
-
-Google Play Store: distribuição e gestão de compras
-
-
-
-5. FINALIDADE DO USO DOS DADOS
-
-As informações coletadas pelos serviços de terceiros são utilizadas para:
-
-
-
-
-
-Exibição de anúncios: melhorar a relevância dos anúncios exibidos através do Google AdMob
-
-
-
-Análise estatística: compreender quais funcionalidades são mais utilizadas para implementar melhorias
-
-
-
-Comparativos entre usuários: calcular médias e rankings agregados exibidos no aplicativo (somente com participação ativa)
-
-
-
-Processamento de compras: gerenciar assinaturas e compras dentro do aplicativo
-
-
-
-Melhoria de desempenho: identificar e corrigir problemas técnicos
-
-
-
-6. BASE LEGAL PARA TRATAMENTO DE DADOS
-
-O tratamento de dados é realizado com base nas seguintes hipóteses:
-
-
-
-
-
-Consentimento do usuário ao utilizar o aplicativo
-
-
-
-Consentimento explícito ao manter ativa a participação nas estatísticas da comunidade (opt-out disponível a qualquer momento)
-
-
-
-Legítimo interesse para melhorias do aplicativo e análise estatística agregada
-
-
-
-Execução de contrato para processamento de compras e assinaturas
-
-
-
-7. COMPARTILHAMENTO DE DADOS
-
-O desenvolvedor não compartilha, vende nem aluga dados pessoais dos usuários. As únicas informações compartilhadas são aquelas coletadas automaticamente pelos serviços de terceiros mencionados, conforme suas respectivas políticas de privacidade.
-
-O desenvolvedor não tem acesso direto aos dados individuais dos usuários, mas recebe relatórios agregados e anonimizados do Firebase Analytics sobre o uso geral do aplicativo.
-
-Transferência internacional de dados:
-Os serviços de terceiros utilizados (Google, RevenueCat) podem transferir dados para servidores localizados fora do Brasil, seguindo suas próprias políticas de privacidade e proteção de dados.
-
-
-
-8. SEGURANÇA DOS DADOS
-
-
-
-
-
-Os dados da carteira armazenados localmente são de responsabilidade do usuário quanto à segurança física do aparelho.
-
-
-
-As estatísticas anônimas enviadas à nuvem são protegidas pelas medidas de segurança do Firebase/Google e são automaticamente removidas após 30 dias.
-
-Limitação de responsabilidade:
-O desenvolvedor adotou medidas técnicas razoáveis para proteger os dados transmitidos, incluindo criptografia em trânsito (TLS) fornecida pela infraestrutura do Google. No entanto, trata-se de um projeto desenvolvido de forma independente, por uma única pessoa, sem equipe de segurança dedicada ou auditoria profissional de terceiros. Por isso, não é possível garantir proteção absoluta contra falhas, vazamentos ou acessos não autorizados decorrentes de vulnerabilidades em serviços de terceiros ou dispositivos comprometidos.
-
-
-
-9. RETENÇÃO DE DADOS
-
-
-
-
-
-Dados locais: permanecem no dispositivo até que o aplicativo seja desinstalado ou os dados sejam excluídos manualmente pelo usuário.
-
-
-
-Estatísticas anônimas da comunidade: retidas no Firebase Firestore por até 30 dias, removidas automaticamente após esse período.
-
-
-
-Dados de terceiros: retidos conforme as políticas de cada serviço (geralmente entre 2 e 14 meses para dados analíticos).
-
-
-
-10. DIREITOS DO USUÁRIO
-
-O usuário tem o direito de:
-
-
-
-
-
-Desativar o envio de estatísticas anônimas a qualquer momento em Preferências
-
-
-
-Exportar os dados da carteira em formato CSV ou XLSX pelo próprio aplicativo
-
-
-
-Excluir todos os dados locais desinstalando o aplicativo
-
-Para exercer outros direitos previstos em lei (acesso, correção, eliminação de dados), entre em contato pelo canal indicado na página do app na Google Play.
-
-
-
-11. ANÚNCIOS PERSONALIZADOS E OPT-OUT
-
-Você pode desativar anúncios personalizados através das configurações do seu dispositivo ou acessando:
-
-
-
-
-
-Google Ads Settings: https://adssettings.google.com/
-
-
-
-Network Advertising Initiative: https://www.networkadvertising.org/choices/
-
-
-
-Atenção: Desativar anúncios personalizados não impede a exibição de anúncios, mas eles serão menos relevantes.
-
-
-
-12. POLÍTICAS DE PRIVACIDADE DOS SERVIÇOS TERCEIROS
-
-
-
-
-
-Google Services e AdMob: https://policies.google.com/privacy
-
-
-
-Firebase Analytics e Firestore: https://firebase.google.com/support/privacy
-
-
-
-RevenueCat: https://www.revenuecat.com/privacy
-
-
-
-Google Play Store: https://play.google.com/about/privacy-security-deceptive-behavior/
-
-
-
-13. DECLARAÇÃO DO DESENVOLVEDOR
-
-O desenvolvedor VandreApps declara que:
-
-
-
-
-
-Não coleta, armazena nem processa dados pessoais dos usuários em servidores próprios
-
-
-
-Todos os dados da carteira (FIIs, operações, rendimentos, valores) permanecem armazenados exclusivamente no dispositivo do usuário
-
-
-
-As estatísticas anônimas da comunidade são enviadas somente quando a participação está ativa, são agregadas, não identificam o usuário individualmente e são removidas automaticamente após 30 dias
-
-
-
-O conteúdo da carteira inserido pelo usuário nunca é enviado ao Firebase Analytics
-
-
-
-O aplicativo não solicita acesso a câmera, microfone, contatos ou localização, exceto quando explicitamente necessário para funcionalidades específicas e sempre com permissão prévia do usuário
-
-
-
-Ao utilizar o aplicativo Controle de FII, você concorda com esta Política de Privacidade e com o tratamento de dados aqui descrito.
-
-
+- Google e AdMob: https://policies.google.com/privacy
+- Firebase: https://firebase.google.com/support/privacy
+- RevenueCat: https://www.revenuecat.com/privacy
+- HG Brasil: https://hgbrasil.com
 
 
 
 en-US (English)
 
 PRIVACY POLICY — Controle de FII
-Last updated: June 13, 2026
+Last updated: December 30, 2026
 Developer: VandreApps
-
 
 
 ABOUT THE DEVELOPER
 
-VandreApps is an independent developer, operating as an individual, without affiliation to any company or corporate organization. All development, maintenance, and support of the Controle de FII application are performed autonomously and individually.
-
+VandreApps is an independent developer, operating as an individual, not affiliated with any company. The Controle de FII app is developed, maintained and supported by one person.
 
 
 1. INTRODUCTION
 
-This Privacy Policy contains information about the collection, use, storage, processing, and protection of user data of the Controle de FII application, developed by VandreApps, with the purpose of demonstrating full transparency and clarifying what types of data are handled and why.
+This policy explains which data is processed when you use Controle de FII, what it is used for, how long it is kept and what choices you have.
 
 
+2. DATA THAT STAYS ON YOUR DEVICE
 
-2. DATA STORAGE
+Your portfolio (transactions, number of shares, average price, income, dividend history) and your settings are stored on your device. Your full portfolio is not sent to the developer. The summaries and ticker lists that may leave the device are described in sections 3 and 4.
 
-Local storage:
-All data created and managed by the user within the application — REIT portfolio, shares, transactions, dividends, average purchase price, dividend history, and custom settings — are stored exclusively on the user's device and are not sent to the developer's servers.
+Depending on your Android settings, the system may include the app's data in your Google Account backup. You and Google control that backup, and the developer has no access to it. Files you export or share go wherever you choose.
 
-The developer does not have access to, does not collect, and does not store this data on any proprietary server.
 
-Usage analytics:
-The application records usage events (screens visited, features accessed) through Firebase Analytics for application improvement purposes. No personal content created by the user is sent in this process.
+3. ASSET DATA LOOKUP
 
+When your portfolio contains an asset that is not in the app's database, the app sends those tickers to the server to retrieve its data (price, name, sector and dividends). The tickers are queried at a market data provider (HG Brasil), with no information identifying you.
 
+These ticker lists are also logged, with no user identification, to fix gaps in the database, and are deleted after about 14 days. To prevent abuse, the server keeps a request counter linked to an anonymous authentication identifier, deleted after about 7 days.
 
-3. ANONYMOUS STATISTICS (optional feature)
+This is part of how the lookup works and does not depend on the community statistics setting. Tickers of heavily traded funds may be kept in a general list with no link to users.
 
-The application may send aggregated, anonymous statistics about portfolio usage to enable application features. Participation is optional: it is enabled by default, can be disabled at any time in Settings → Community Statistics, and data is stored only temporarily — for up to 30 days — being automatically deleted after that period.
 
-When active, only summary information is sent — such as REIT tickers (in limited quantity), number of funds held, approximate sector distribution, and recent buy or sell activity. To count participants without identifying them, the app uses a random identifier generated on the device, with no link to name, email, or account.
+4. COMMUNITY STATISTICS (optional)
 
-Name, email, individual financial values, full portfolio, and detailed transaction history are never sent.
+The app may send a portfolio summary to build community comparisons and rankings. Participation is enabled by default and can be turned off at any time in Preferences → Community Statistics.
 
-When participation is disabled, the application immediately stops sending statistics and the features that depend on them become unavailable.
+When enabled, the app sends:
+- REIT (FII) and stock tickers (limited number);
+- number of funds held;
+- approximate percentage distribution by sector;
+- the three largest funds and the main recent buys and sells (tickers only).
 
+Your name, email, money values, number of shares and detailed transaction history are not sent. To count participants, the app uses a random identifier created on the device, with no link to name, email or account.
 
+Submissions are kept for the current month and the two previous ones (62 to 93 days, depending on the calendar) and then deleted automatically. Aggregated reports do not identify participants. To prevent abuse, a submission counter linked to the anonymous authentication identifier is kept for about 7 days.
 
-4. INFORMATION COLLECTED BY THIRD PARTIES
+If you turn participation off, sending stops and the features that depend on it become unavailable. Submissions already made are deleted within the period above.
 
-The application uses third-party services that may automatically collect information for analysis, advertising, and purchase processing purposes.
 
-4.1. Data collected by third-party services
+5. DATA COLLECTED BY THIRD-PARTY SERVICES
 
+The app uses third-party services for advertising, usage analytics and purchases. They automatically collect:
+- device and app identifiers, including the advertising ID;
+- device model, operating system and app version;
+- approximate location, estimated from the IP address (the app does not request location permission and does not use GPS);
+- app usage: screens visited, features used and session length;
+- diagnostics, crash and performance data;
+- ads shown and clicks;
+- history of in-app purchases and subscriptions.
 
+The tickers, values, quantities and transactions in your portfolio are not sent to Firebase Analytics.
 
+Services used:
+- Google AdMob: advertising;
+- Firebase Analytics: usage and performance analysis;
+- Firebase Authentication, Cloud Functions, Firestore and Storage (Google): anonymous identification, server and data files;
+- RevenueCat: subscriptions and purchases;
+- Google Play: distribution and payments;
+- HG Brasil: market data (receives only tickers, sent by our server).
 
 
-Device identification: model, operating system, application version, and unique identifiers
+6. PURPOSES
 
+- Provide app features, including data lookup and comparisons.
+- Process purchases and subscriptions.
+- Show ads and measure their performance.
+- Understand usage and improve the app.
+- Fix technical problems.
+- Protect the service against abuse and fraud.
 
 
-Usage information: access frequency, features used, session duration
+7. LEGAL BASIS (Brazilian LGPD)
 
+- Performance of a contract: app operation, purchases and subscriptions.
+- Legitimate interest: app improvement, security, abuse prevention and aggregated statistics, including community statistics, with the option to turn them off.
+- Consent, when required by law or by the platform, for example for personalized ads.
 
 
-Advertising information: number of impressions, clicks, and interactions
+8. SHARING
 
+The developer does not sell or rent data. Data is shared with the services listed in section 5 for the purposes described. For advertising, identifiers, approximate location, app usage and diagnostics are shared with Google and its advertising partners.
 
+These services may process data on servers outside Brazil, under their own policies.
 
-Transaction data: information about in-app purchases
 
+9. SECURITY
 
+Data is transmitted with encryption (HTTPS/TLS). The security of data stored on your device also depends on how you protect it. This project is maintained by a single person, without a third-party security audit, and absolute protection cannot be guaranteed.
 
-Navigation events: screens viewed, features accessed, time on each functionality
 
+10. RETENTION
 
+- Portfolio on your device: until you erase the data or uninstall the app (Android backups follow your Google Account rules).
+- Data lookup tickers: about 14 days.
+- Community statistics: current month and the two previous ones (62 to 93 days).
+- Statistics submission and request counters: about 7 days.
+- Anonymous authentication identifier (a random code, with no name or email): while the service exists, or until you use "Excluir meus dados" (delete my data).
+- Third-party data: according to each service's policy.
 
-Important: The content entered by the user (REIT tickers, amounts, quantities, transactions, dividends) is NOT sent to Firebase Analytics. Only usage and navigation metrics are collected.
 
-4.2. Third-party services used
+11. YOUR RIGHTS
 
+You can:
+- turn off community statistics in Preferences;
+- export your portfolio to CSV or XLSX in the app;
+- erase on-device data by clearing the app's data or uninstalling it;
+- delete your statistics submissions and anonymous identifier from the server in Preferences → "Excluir meus dados" (recent Android versions). Analytics and purchase history are not erased by this button;
+- request access, correction or deletion of data through the contact shown on the app's Google Play page.
 
+Server records have no name or email, and most of them expire on their own within the periods in section 10. For this reason, it may not be possible to locate the records of a specific person.
 
 
+12. PERSONALIZED ADS
 
-Google AdMob: ad display
+You can reset or delete your advertising ID and limit personalized ads in Android settings, or at https://adssettings.google.com/. Ads will still appear, only less relevant.
 
 
+13. CHILDREN
 
-Firebase Analytics: application usage and performance analysis
+The app is aimed at investors and is not intended for children.
 
 
+14. CHANGES TO THIS POLICY
 
-Firebase Firestore: storage of anonymous community statistics (only when participation is active)
+This policy may be updated. The date at the top shows the current version.
 
 
+15. THIRD-PARTY POLICIES
 
-RevenueCat: subscription and in-app purchase management (supporter plan)
-
-
-
-Google Play Store: distribution and in-app purchase management
-
-
-
-5. PURPOSE OF DATA USE
-
-Information collected by third-party services is used to:
-
-
-
-
-
-Ad display: improve the relevance of ads shown to users through Google AdMob
-
-
-
-Statistical analysis: understand which features are most used to implement improvements
-
-
-
-User comparisons: compute aggregated averages and rankings displayed in the application (only when participation is active)
-
-
-
-Purchase processing: manage subscriptions and in-app purchases
-
-
-
-Performance improvement: identify and fix technical issues
-
-
-
-6. LEGAL BASIS FOR DATA PROCESSING
-
-Data processing is carried out based on the following legal bases:
-
-
-
-
-
-User consent when using the application
-
-
-
-Explicit consent by keeping community statistics participation active (opt-out available at any time)
-
-
-
-Legitimate interest for application improvements and aggregated statistical analysis
-
-
-
-Contract execution for purchase and subscription processing
-
-
-
-7. DATA SHARING
-
-The developer does not share, sell, or rent users' personal data. The only information shared is that automatically collected by the mentioned third-party services, according to their respective privacy policies.
-
-The developer does not have direct access to individual user data but receives aggregated and anonymized reports from Firebase Analytics about general application usage.
-
-International data transfer:
-The third-party services used (Google, RevenueCat) may transfer data to servers located outside Brazil, following their own privacy and data protection policies.
-
-
-
-8. DATA SECURITY
-
-
-
-
-
-Portfolio data stored locally is the user's responsibility in terms of physical device security.
-
-
-
-Anonymous statistics sent to the cloud are protected by Firebase/Google security measures and are automatically deleted after 30 days.
-
-Limitation of liability:
-The developer has made reasonable technical efforts to protect transmitted data, including in-transit encryption (TLS) provided by Google's infrastructure. However, this is an independently developed project, maintained by a single person, without a dedicated security team or professional third-party security audit. Therefore, absolute protection cannot be guaranteed against failures, leaks, or unauthorized access resulting from vulnerabilities in third-party services or compromised devices.
-
-
-
-9. DATA RETENTION
-
-
-
-
-
-Local data: remains on the device until the application is uninstalled or data is manually deleted by the user.
-
-
-
-Anonymous community statistics: retained in Firebase Firestore for up to 30 days, automatically deleted after that period.
-
-
-
-Third-party data: retained according to each service's policies (generally between 2 and 14 months for analytical data).
-
-
-
-10. USER RIGHTS
-
-The user has the right to:
-
-
-
-
-
-Disable anonymous statistics at any time in Settings
-
-
-
-Export portfolio data in CSV or XLSX format through the application
-
-
-
-Delete all local data by uninstalling the application
-
-To exercise other rights provided by law (access, correction, deletion of data), contact us through the channel indicated on the app's Google Play page.
-
-
-
-11. PERSONALIZED ADVERTISING AND OPT-OUT
-
-You can disable personalized ads through your device settings or by accessing:
-
-
-
-
-
-Google Ads Settings: https://adssettings.google.com/
-
-
-
-Network Advertising Initiative: https://www.networkadvertising.org/choices/
-
-
-
-Note: Disabling personalized ads does not prevent ad display, but they will be less relevant to your interests.
-
-
-
-12. THIRD-PARTY SERVICE PRIVACY POLICIES
-
-
-
-
-
-Google Services and AdMob: https://policies.google.com/privacy
-
-
-
-Firebase Analytics and Firestore: https://firebase.google.com/support/privacy
-
-
-
-RevenueCat: https://www.revenuecat.com/privacy
-
-
-
-Google Play Store: https://play.google.com/about/privacy-security-deceptive-behavior/
-
-
-
-13. DEVELOPER DECLARATION
-
-The developer VandreApps declares that:
-
-
-
-
-
-Does not collect, store, or process users' personal data on proprietary servers
-
-
-
-All portfolio data (REITs, transactions, dividends, values) remains stored exclusively on the user's device
-
-
-
-Anonymous community statistics are sent only when participation is active, are aggregated, do not individually identify the user, and are automatically deleted after 30 days
-
-
-
-The content of the portfolio entered by the user is never sent to Firebase Analytics
-
-
-
-The application does not request access to camera, microphone, contacts, or location, except when explicitly required for specific features and always with prior user permission
-
-
-
-By using the Controle de FII application, you agree to this Privacy Policy and the data processing described herein.
+- Google and AdMob: https://policies.google.com/privacy
+- Firebase: https://firebase.google.com/support/privacy
+- RevenueCat: https://www.revenuecat.com/privacy
+- HG Brasil: https://hgbrasil.com
