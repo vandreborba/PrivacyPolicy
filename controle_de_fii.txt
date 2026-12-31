@@ -1,7 +1,7 @@
 pt-BR (Português Brasileiro)
 
 POLÍTICA DE PRIVACIDADE — Controle de FII
-Última atualização: 30 de dezembro de 2026
+Última atualização: 31 de dezembro de 2026
 Desenvolvedor: VandreApps
 
 
@@ -17,7 +17,7 @@ Esta política explica quais dados são tratados quando você usa o aplicativo C
 
 2. DADOS QUE FICAM NO SEU APARELHO
 
-Sua carteira (operações, quantidades de cotas, preço médio, rendimentos, histórico de dividendos) e suas configurações são armazenadas no aparelho. A carteira completa não é enviada ao desenvolvedor. Os resumos e listas de siglas que podem sair do aparelho estão descritos nas seções 3 e 4.
+Sua carteira (operações, quantidades de cotas, preço médio, rendimentos, histórico de dividendos) e suas configurações são armazenadas no aparelho. A carteira completa não é enviada ao desenvolvedor. Os resumos e listas de siglas que podem sair do aparelho estão descritos nas seções 3, 4 e 5.
 
 Conforme as configurações do seu Android, o sistema pode incluir os dados do aplicativo no backup da sua Conta Google. Esse backup é controlado por você e pelo Google, e o desenvolvedor não tem acesso a ele. Arquivos que você exporta ou compartilha vão para onde você escolher.
 
@@ -48,7 +48,21 @@ Os envios são guardados durante o mês atual e os dois meses anteriores (de 62 
 Ao desativar a participação, o envio para, e os recursos que dependem dele ficam indisponíveis. Envios já feitos são apagados no prazo acima.
 
 
-5. DADOS COLETADOS POR SERVIÇOS DE TERCEIROS
+5. LEITURA DE PRINT DA CORRETORA (opcional)
+
+Em versões recentes para Android, você pode importar a carteira a partir de um print da tela da sua corretora. O recurso só é usado quando você o escolhe e aceita o aviso mostrado pelo app.
+
+- A imagem é lida no próprio aparelho e não é enviada a nenhum servidor.
+- O texto reconhecido é enviado ao nosso servidor, que o repassa à DeepSeek, uma empresa de inteligência artificial, para identificar os fundos, as quantidades e o preço médio.
+- O texto contém o que aparecer no print. Ele pode incluir valores e saldos e, se estiverem na tela, seu nome ou número da conta. Recorte ou evite essas partes.
+- Nosso servidor não grava o texto nem o registra em logs. Junto com o texto não enviamos à DeepSeek nome, e-mail nem identificador seu.
+- A DeepSeek processa e armazena dados na China, não informa por quanto tempo guarda o texto e pode usá-lo para melhorar e treinar os serviços dela, conforme a política dela.
+- Para limitar o uso, o servidor conta as leituras associadas ao identificador anônimo de autenticação. Esse contador é apagado após cerca de 35 dias.
+
+A leitura é feita por inteligência artificial e pode errar: confira os dados antes de salvar.
+
+
+6. DADOS COLETADOS POR SERVIÇOS DE TERCEIROS
 
 O aplicativo usa serviços de terceiros para anúncios, análise de uso e compras. Eles coletam automaticamente:
 - identificadores do aparelho e do aplicativo, incluindo o ID de publicidade;
@@ -65,12 +79,14 @@ Serviços utilizados:
 - Google AdMob: anúncios;
 - Firebase Analytics: análise de uso e desempenho;
 - Firebase Authentication, Cloud Functions, Firestore e Storage (Google): identificação anônima, servidor e arquivos de dados;
+- Google ML Kit: leitura do texto do print no aparelho (a imagem não sai do celular; o ML Kit envia ao Google informações do aparelho e do app, métricas de desempenho e identificadores da instalação, para diagnóstico);
+- DeepSeek: interpretação do texto do print (seção 5);
 - RevenueCat: assinaturas e compras;
 - Google Play: distribuição e pagamentos;
 - HG Brasil: dados de mercado (recebe apenas siglas, enviadas pelo nosso servidor).
 
 
-6. FINALIDADES
+7. FINALIDADES
 
 - Fornecer as funções do aplicativo, incluindo busca de dados e comparativos.
 - Processar compras e assinaturas.
@@ -80,36 +96,38 @@ Serviços utilizados:
 - Proteger o serviço contra abuso e fraude.
 
 
-7. BASE LEGAL (LGPD)
+8. BASE LEGAL (LGPD)
 
 - Execução de contrato: funcionamento do app, compras e assinaturas.
 - Legítimo interesse: melhoria do app, segurança, prevenção de abuso e estatísticas agregadas, inclusive as da comunidade, com opção de desativar.
-- Consentimento, quando a lei ou a plataforma o exigir, por exemplo para anúncios personalizados.
+- Consentimento: leitura de print, inclusive o envio do texto para fora do Brasil, e, quando a lei ou a plataforma o exigir, anúncios personalizados.
 
 
-8. COMPARTILHAMENTO
+9. COMPARTILHAMENTO
 
-O desenvolvedor não vende nem aluga dados. Há compartilhamento com os serviços listados na seção 5, para as finalidades descritas. No caso de anúncios, identificadores, localização aproximada, uso do app e diagnósticos são compartilhados com o Google e seus parceiros de publicidade.
+O desenvolvedor não vende nem aluga dados. Há compartilhamento com os serviços listados na seção 6, para as finalidades descritas. O texto do print é enviado à DeepSeek somente quando você usa a leitura de print. No caso de anúncios, identificadores, localização aproximada, uso do app e diagnósticos são compartilhados com o Google e seus parceiros de publicidade.
 
 Esses serviços podem processar dados em servidores fora do Brasil, conforme suas próprias políticas.
 
 
-9. SEGURANÇA
+10. SEGURANÇA
 
 Os dados são transmitidos com criptografia (HTTPS/TLS). A segurança dos dados guardados no aparelho depende também dos seus cuidados com ele. Este é um projeto mantido por uma única pessoa, sem auditoria de segurança de terceiros, e não é possível garantir proteção absoluta.
 
 
-10. POR QUANTO TEMPO OS DADOS SÃO GUARDADOS
+11. POR QUANTO TEMPO OS DADOS SÃO GUARDADOS
 
 - Carteira no aparelho: até você apagar os dados ou desinstalar o app (backups do Android seguem as regras da sua Conta Google).
 - Siglas de busca de dados: cerca de 14 dias.
 - Estatísticas da comunidade: mês atual e os dois anteriores (62 a 93 dias).
 - Contadores de envio de estatísticas e de consultas: cerca de 7 dias.
+- Contadores de leitura de print: cerca de 35 dias.
+- Texto do print: não é guardado pelo nosso servidor; na DeepSeek, por prazo que ela não informa.
 - Identificador anônimo de autenticação (um código aleatório, sem nome nem e-mail): enquanto o serviço existir, ou até você usar "Excluir meus dados".
 - Dados de terceiros: conforme a política de cada serviço.
 
 
-11. SEUS DIREITOS
+12. SEUS DIREITOS
 
 Você pode:
 - desativar as estatísticas da comunidade em Preferências;
@@ -118,28 +136,30 @@ Você pode:
 - apagar do servidor os envios de estatísticas e o identificador anônimo em Preferências → Excluir meus dados (versões recentes do app para Android). O histórico de análise e de compras não é apagado por esse botão;
 - pedir acesso, correção ou eliminação de dados, pelo contato indicado na página do app na Google Play.
 
-Os registros do servidor não têm nome nem e-mail, e a maior parte expira sozinha nos prazos da seção 10. Por isso, pode não ser possível localizar os registros de uma pessoa específica.
+Os registros do servidor não têm nome nem e-mail, e a maior parte expira sozinha nos prazos da seção 11. Por isso, pode não ser possível localizar os registros de uma pessoa específica.
 
 
-12. ANÚNCIOS PERSONALIZADOS
+13. ANÚNCIOS PERSONALIZADOS
 
 Você pode redefinir ou apagar o ID de publicidade e limitar anúncios personalizados nas configurações do Android, ou em https://adssettings.google.com/. Os anúncios continuam aparecendo, apenas menos relevantes.
 
 
-13. CRIANÇAS
+14. CRIANÇAS
 
 O aplicativo é voltado a investidores e não se destina a crianças.
 
 
-14. MUDANÇAS NESTA POLÍTICA
+15. MUDANÇAS NESTA POLÍTICA
 
 Esta política pode ser atualizada. A data no início indica a versão em vigor.
 
 
-15. POLÍTICAS DOS SERVIÇOS DE TERCEIROS
+16. POLÍTICAS DOS SERVIÇOS DE TERCEIROS
 
 - Google e AdMob: https://policies.google.com/privacy
 - Firebase: https://firebase.google.com/support/privacy
+- Google ML Kit: https://developers.google.com/ml-kit/android-data-disclosure
+- DeepSeek: https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html
 - RevenueCat: https://www.revenuecat.com/privacy
 - HG Brasil: https://hgbrasil.com
 
@@ -148,7 +168,7 @@ Esta política pode ser atualizada. A data no início indica a versão em vigor.
 en-US (English)
 
 PRIVACY POLICY — Controle de FII
-Last updated: December 30, 2026
+Last updated: December 31, 2026
 Developer: VandreApps
 
 
@@ -164,7 +184,7 @@ This policy explains which data is processed when you use Controle de FII, what 
 
 2. DATA THAT STAYS ON YOUR DEVICE
 
-Your portfolio (transactions, number of shares, average price, income, dividend history) and your settings are stored on your device. Your full portfolio is not sent to the developer. The summaries and ticker lists that may leave the device are described in sections 3 and 4.
+Your portfolio (transactions, number of shares, average price, income, dividend history) and your settings are stored on your device. Your full portfolio is not sent to the developer. The summaries and ticker lists that may leave the device are described in sections 3, 4 and 5.
 
 Depending on your Android settings, the system may include the app's data in your Google Account backup. You and Google control that backup, and the developer has no access to it. Files you export or share go wherever you choose.
 
@@ -195,7 +215,21 @@ Submissions are kept for the current month and the two previous ones (62 to 93 d
 If you turn participation off, sending stops and the features that depend on it become unavailable. Submissions already made are deleted within the period above.
 
 
-5. DATA COLLECTED BY THIRD-PARTY SERVICES
+5. BROKER SCREENSHOT READING (optional)
+
+In recent Android versions you can import your portfolio from a screenshot of your broker's screen. The feature is only used when you choose it and accept the notice shown by the app.
+
+- The image is read on your device and is not sent to any server.
+- The recognized text is sent to our server, which forwards it to DeepSeek, an artificial intelligence company, to identify the funds, quantities and average price.
+- The text contains whatever appears in the screenshot. It may include values and balances and, if shown, your name or account number. Crop or avoid those parts.
+- Our server does not store or log the text. We do not send DeepSeek your name, email or identifier along with it.
+- DeepSeek processes and stores data in China, does not state how long it keeps the text, and may use it to improve and train its services, under its own policy.
+- To limit usage, the server counts readings linked to the anonymous authentication identifier. This counter is deleted after about 35 days.
+
+The reading is done by artificial intelligence and may be wrong: check the data before saving.
+
+
+6. DATA COLLECTED BY THIRD-PARTY SERVICES
 
 The app uses third-party services for advertising, usage analytics and purchases. They automatically collect:
 - device and app identifiers, including the advertising ID;
@@ -212,12 +246,14 @@ Services used:
 - Google AdMob: advertising;
 - Firebase Analytics: usage and performance analysis;
 - Firebase Authentication, Cloud Functions, Firestore and Storage (Google): anonymous identification, server and data files;
+- Google ML Kit: on-device text reading of the screenshot (the image does not leave your phone; ML Kit sends Google device and app information, performance metrics and installation identifiers for diagnostics);
+- DeepSeek: interpretation of the screenshot text (section 5);
 - RevenueCat: subscriptions and purchases;
 - Google Play: distribution and payments;
 - HG Brasil: market data (receives only tickers, sent by our server).
 
 
-6. PURPOSES
+7. PURPOSES
 
 - Provide app features, including data lookup and comparisons.
 - Process purchases and subscriptions.
@@ -227,36 +263,38 @@ Services used:
 - Protect the service against abuse and fraud.
 
 
-7. LEGAL BASIS (Brazilian LGPD)
+8. LEGAL BASIS (Brazilian LGPD)
 
 - Performance of a contract: app operation, purchases and subscriptions.
 - Legitimate interest: app improvement, security, abuse prevention and aggregated statistics, including community statistics, with the option to turn them off.
-- Consent, when required by law or by the platform, for example for personalized ads.
+- Consent: screenshot reading, including sending the text outside Brazil, and, when required by law or by the platform, personalized ads.
 
 
-8. SHARING
+9. SHARING
 
-The developer does not sell or rent data. Data is shared with the services listed in section 5 for the purposes described. For advertising, identifiers, approximate location, app usage and diagnostics are shared with Google and its advertising partners.
+The developer does not sell or rent data. Data is shared with the services listed in section 6 for the purposes described. The screenshot text is sent to DeepSeek only when you use screenshot reading. For advertising, identifiers, approximate location, app usage and diagnostics are shared with Google and its advertising partners.
 
 These services may process data on servers outside Brazil, under their own policies.
 
 
-9. SECURITY
+10. SECURITY
 
 Data is transmitted with encryption (HTTPS/TLS). The security of data stored on your device also depends on how you protect it. This project is maintained by a single person, without a third-party security audit, and absolute protection cannot be guaranteed.
 
 
-10. RETENTION
+11. RETENTION
 
 - Portfolio on your device: until you erase the data or uninstall the app (Android backups follow your Google Account rules).
 - Data lookup tickers: about 14 days.
 - Community statistics: current month and the two previous ones (62 to 93 days).
 - Statistics submission and request counters: about 7 days.
+- Screenshot reading counters: about 35 days.
+- Screenshot text: not stored by our server; at DeepSeek, for a period it does not state.
 - Anonymous authentication identifier (a random code, with no name or email): while the service exists, or until you use "Excluir meus dados" (delete my data).
 - Third-party data: according to each service's policy.
 
 
-11. YOUR RIGHTS
+12. YOUR RIGHTS
 
 You can:
 - turn off community statistics in Preferences;
@@ -265,27 +303,29 @@ You can:
 - delete your statistics submissions and anonymous identifier from the server in Preferences → "Excluir meus dados" (recent Android versions). Analytics and purchase history are not erased by this button;
 - request access, correction or deletion of data through the contact shown on the app's Google Play page.
 
-Server records have no name or email, and most of them expire on their own within the periods in section 10. For this reason, it may not be possible to locate the records of a specific person.
+Server records have no name or email, and most of them expire on their own within the periods in section 11. For this reason, it may not be possible to locate the records of a specific person.
 
 
-12. PERSONALIZED ADS
+13. PERSONALIZED ADS
 
 You can reset or delete your advertising ID and limit personalized ads in Android settings, or at https://adssettings.google.com/. Ads will still appear, only less relevant.
 
 
-13. CHILDREN
+14. CHILDREN
 
 The app is aimed at investors and is not intended for children.
 
 
-14. CHANGES TO THIS POLICY
+15. CHANGES TO THIS POLICY
 
 This policy may be updated. The date at the top shows the current version.
 
 
-15. THIRD-PARTY POLICIES
+16. THIRD-PARTY POLICIES
 
 - Google and AdMob: https://policies.google.com/privacy
 - Firebase: https://firebase.google.com/support/privacy
+- Google ML Kit: https://developers.google.com/ml-kit/android-data-disclosure
+- DeepSeek: https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html
 - RevenueCat: https://www.revenuecat.com/privacy
 - HG Brasil: https://hgbrasil.com
